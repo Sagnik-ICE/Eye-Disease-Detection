@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+.egg
+
+# Virtual environments
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TensorFlow / Keras
+*.h5.tmp
+*.pb
+
+# Testing
+.pytest_cache/
+.coverage
+
+# XAI Results
+XAI_Results/
+
+# Local data directories
+Eye_Disease_DataSet/
+*.jpg
+*.png
+*.jpeg
